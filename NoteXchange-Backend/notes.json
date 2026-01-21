@@ -1,0 +1,90 @@
+[
+  {
+    "id": "9b7ec384-a1d3-42d3-bc91-e007931078c2",
+    "title": "Unit 1",
+    "subject": "DBMS",
+    "description": "B.Tech. 3rd year",
+    "uploader": "Sanya Singh",
+    "uploadDate": "2025-11-08T15:08:40.223Z",
+    "fileName": "DBMS 1  (1).pdf",
+    "filePath": "/uploads/noteFile-1762614520172-551253560.pdf",
+    "downloads": 1
+  },
+  {
+    "id": "345763e2-d62c-400d-82ff-b83b36e01275",
+    "title": "Unit 2",
+    "subject": "DBMS",
+    "description": "B.Tech. 3rd Year",
+    "uploader": "Sanya Singh",
+    "uploadDate": "2025-11-09T05:03:20.243Z",
+    "fileName": "Dbms unit 2 - Copy.pdf",
+    "filePath": "/uploads/noteFile-1762664599977-476115122.pdf",
+    "downloads": 0
+  },
+  {
+    "id": "a13b0ec7-c84a-4dfe-8ae0-9fcb5ee12df7",
+    "title": "Unit 1",
+    "subject": "DAA (Design and Analysis of Algorithm)",
+    "description": "B.Tech. 3rd Year",
+    "uploader": "Sanya Singh",
+    "uploadDate": "2025-11-09T05:06:24.468Z",
+    "fileName": "DAA UnitT 1.pdf",
+    "filePath": "/uploads/noteFile-1762664784434-818945524.pdf",
+    "downloads": 1
+  },
+  {
+    "id": "4cc1595a-04d3-4655-a7ab-b85f93a86810",
+    "title": "Unit 1",
+    "subject": "DWDM (Data Warehouse and Data Mining)",
+    "description": "B.Tech. 3rd year",
+    "uploader": "Sanya Singh",
+    "uploadDate": "2025-11-09T05:07:52.657Z",
+    "fileName": "DWDM Unit-1 Notes.pdf",
+    "filePath": "/uploads/noteFile-1762664872633-587574988.pdf",
+    "downloads": 1
+  },
+  {
+    "id": "c74f73af-37ce-4ec8-a56f-9f6a5f6d4d49",
+    "title": "Unit 3",
+    "subject": "DWDM (Data Warehouse and Data Mining)",
+    "description": "B.Tech. 3rd Year",
+    "uploader": "Sanya Singh",
+    "uploadDate": "2025-11-09T05:08:56.768Z",
+    "fileName": "DWDM Unit-3 Complete Notes.pdf",
+    "filePath": "/uploads/noteFile-1762664936756-107203527.pdf",
+    "downloads": 0
+  },
+  {
+    "id": "2104807e-7da1-4cc4-94f5-d0fbc4654009",
+    "title": "Relational Algebra",
+    "subject": "DBMS",
+    "description": "Important Topic B.Tech. 5th Semester",
+    "uploader": "Sanya Singh",
+    "uploadDate": "2025-11-09T06:05:50.188Z",
+    "fileName": "relational algebra dbms.pdf",
+    "filePath": "/uploads/file-1762668350106-276628500.pdf",
+    "downloads": 0
+  },
+  {
+    "id": "873f7a64-f3b8-4fdc-b68e-571b4c807415",
+    "title": "Unit 3",
+    "subject": "DAA (Design and Analysis of Algorithm)",
+    "description": "B.Tech. 3rd Year",
+    "uploader": "Sanya Singh",
+    "uploadDate": "2025-11-13T04:15:41.391Z",
+    "fileName": "Unit 3 algorithms .pdf",
+    "filePath": "/uploads/file-1763007339952-303530009.pdf",
+    "downloads": 3
+  },
+  {
+    "id": "ae922806-4526-4866-b871-3c25d93e7be9",
+    "title": "DAA Lab File",
+    "subject": "Design and Analysis of Algorithm",
+    "description": "for you internal or external semester practicals",
+    "uploader": "Sanya Singh",
+    "uploadDate": "2026-01-21T19:44:03.738Z",
+    "fileName": "daa file lab.docx",
+    "filePath": "/uploads/file-1769024643718-194323739.docx",
+    "downloads": 0
+  }
+]
