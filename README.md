@@ -148,15 +148,8 @@ Contributions are welcome and appreciated.
 
 ---
 
-## 📜 License & Copyright
+## 📜 License
 
-Copyright © 2025 **Sanya Singh Rathore**.
-All rights reserved.
+© 2025 Sanya Singh Rathore.  
+This project is intended for academic and learning purposes only.
 
-This project is created for academic and learning purposes.
-oursanya-1612/NotesXchange.git](https://github.com/sanya-1612/NotesXchange.git)
-cd NotesXchange_Project
-Backend SetupBashcd backend
-npm install
-mkdir uploads
-Running the ApplicationStart Server: Run node server.js (Server runs on http://localhost:3000)Launch Frontend: Open index.html in your browser or use VS Code Live Server.🔌 API EndpointsMethodEndpointDescriptionGET/api/notesFetch all available notesPOST/api/notesUpload a new note with file🤝 ContributingFork the project.Create your Feature Branch (git checkout -b feature/AmazingFeature).Commit your changes (git commit -m 'Add some AmazingFeature').Push to the Branch (git push origin feature/AmazingFeature).Open a Pull Request.👩‍💻 AuthorSanya Singh RathoreGitHub: @sanya-1612Project: NotesXchangeCopyright © 2025 Sanya Singh Rathore. All rights reserved.ी
