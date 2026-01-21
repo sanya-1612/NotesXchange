@@ -1,8 +1,8 @@
-# Dependency folders (यह सबसे ज़रूरी है)
+# Dependency folders 
 node_modules/
 backend/node_modules/
 
-# Environment files (अगर आपने पासवर्ड रखे हैं)
+# Environment files 
 .env
 
 # OS generated files
